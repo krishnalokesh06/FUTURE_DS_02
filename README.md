@@ -111,7 +111,7 @@ This project demonstrates how data analysis can help businesses understand custo
 
 ## 👤 Author
 
-**Tharun**
+**K.LOKESH**
 Aspiring Data Analyst | SQL | Power BI | Python
 
 ---
